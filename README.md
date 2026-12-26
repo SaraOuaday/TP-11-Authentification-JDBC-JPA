@@ -1,8 +1,5 @@
 # TP 11 : Authentification JDBC / JPA
 
-Nom : [Nom et prénom]
-Filière : [Filière]
-
 ## Le projet
 
 Dans les TP précédents, les utilisateurs étaient écrits dans le code et disparaissaient à chaque arrêt de l'application. Ici ils sont enregistrés dans MySQL, avec leurs rôles. Spring Security va les chercher dans la base au moment de la connexion.
